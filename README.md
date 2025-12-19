@@ -11,7 +11,9 @@ Clean separation of frontend, backend, and shared logic
 
 Tech Stack
 Frontend:React  Vite  TypeScript  Tailwind CSS
+
 Backend:Node.js  REST-based backend services
+
 Database:Relational database using an ORM    Centralized data models for expenses, groups, and settlements
 
 Getting Started
